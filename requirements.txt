@@ -1,0 +1,6 @@
+# Python 3.13 was used to build and verify this warehouse.
+# Standard library modules handle S3 XML discovery, resumable HTTP downloads,
+# SHA-256 verification, and bz2 decompression; only DuckDB and PyArrow are
+# required third-party packages.
+duckdb>=2.0.0,<3.0.0
+pyarrow>=26.0.0,<27.0.0

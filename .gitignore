@@ -1,0 +1,30 @@
+# Raw CourtListener bulk downloads (up to ~65 GB compressed) are fetched with
+# scripts/fetch_sources.py and are never committed to git.
+raw/
+
+# Fetch logs hold local download paths.
+logs/*.log
+
+# Python bytecode and test caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# DuckDB temporary spill space and staging files.
+warehouse/tmp/
+
+# Warehouse Parquet tables and generated checksum dumps are distributed as
+# Source Cooperative / Zenodo / GitHub Release artifacts, not in git.
+warehouse/**/*.parquet
+warehouse/**/*.tsv
+warehouse/**/*.json
+warehouse/manifest/SHA256SUMS.txt
+warehouse/views.sql
+warehouse/qc/integrity_audit.md
+warehouse/qc/citation_graph.md
+
+# Keep lightweight committed provenance manifests and live S3 QC record.
+!warehouse/manifest/s3_snapshot.tsv
+!warehouse/manifest/s3_snapshot.json
+!warehouse/manifest/files.tsv
+!warehouse/qc/live_s3_courts_check.md

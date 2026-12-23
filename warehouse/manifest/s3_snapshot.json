@@ -1,0 +1,486 @@
+{
+  "discovered_at_utc": "2026-12-23T17:27:23Z",
+  "bucket_url": "https://com-courtlistener-storage.s3.amazonaws.com",
+  "prefix": "bulk-data/",
+  "snapshot_date": "2026-09-30",
+  "total_bucket_objects": 1111,
+  "selected_object_count": 35,
+  "total_selected_bytes": 65087434101,
+  "profile_bytes": {
+    "minimal": 672561,
+    "citation-graph": 63525519889,
+    "full": 65087434101
+  },
+  "objects": [
+    {
+      "key": "bulk-data/citation-map-2026-09-30.csv.bz2",
+      "table": "citation-map",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 533110848,
+      "last_modified": "2026-09-30T20:21:04.000Z",
+      "etag": "1cd5557d225089ba1e389509261a563b-64",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/citation-map-2026-09-30.csv.bz2",
+      "profiles": [
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/citations-2026-09-30.csv.bz2",
+      "table": "citations",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 127468518,
+      "last_modified": "2026-09-30T20:24:07.000Z",
+      "etag": "268d954bc431d2e090bdf200f5a40023-16",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/citations-2026-09-30.csv.bz2",
+      "profiles": [
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/court-appeals-to-2026-09-30.csv.bz2",
+      "table": "court-appeals-to",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 118,
+      "last_modified": "2026-09-30T20:20:59.000Z",
+      "etag": "a0dd741a7e3a2f95da484a4e8c5be43d",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/court-appeals-to-2026-09-30.csv.bz2",
+      "profiles": [
+        "minimal",
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/courthouses-2026-09-30.csv.bz2",
+      "table": "courthouses",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 17268,
+      "last_modified": "2026-09-30T20:20:59.000Z",
+      "etag": "7986edd8f9b0d6bbd13166e640e824d5",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/courthouses-2026-09-30.csv.bz2",
+      "profiles": [
+        "minimal",
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/courts-2026-09-30.csv.bz2",
+      "table": "courts",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 81226,
+      "last_modified": "2026-09-30T09:00:24.000Z",
+      "etag": "3408dd2c7196d565d2ac2cc06f7f830b",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/courts-2026-09-30.csv.bz2",
+      "profiles": [
+        "minimal",
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/dockets-2026-09-30.csv.bz2",
+      "table": "dockets",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 5144011100,
+      "last_modified": "2026-09-30T09:03:42.000Z",
+      "etag": "ac69e7b2bf485c3605f6fc10159ba130-614",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/dockets-2026-09-30.csv.bz2",
+      "profiles": [
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosure-investments-2026-09-30.csv.bz2",
+      "table": "financial-disclosure-investments",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 36608328,
+      "last_modified": "2026-09-30T20:31:26.000Z",
+      "etag": "cc639002542b74d44466a3e0b2812411-5",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosure-investments-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-2026-09-30.csv.bz2",
+      "table": "financial-disclosures",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 5635744,
+      "last_modified": "2026-09-30T20:31:20.000Z",
+      "etag": "77545d9ccc418a8ccf5228ca41f24785",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-agreements-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-agreements",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 318103,
+      "last_modified": "2026-09-30T20:31:44.000Z",
+      "etag": "90fe064ff8a1b8748d0b97f5a4d19c08",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-agreements-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-debts-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-debts",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 393432,
+      "last_modified": "2026-09-30T20:31:48.000Z",
+      "etag": "7e9bdc4bd967e01b50d6b7eb65a13ec6",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-debts-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-gifts-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-gifts",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 68178,
+      "last_modified": "2026-09-30T20:31:47.000Z",
+      "etag": "24f9d6b3c2d3668cc18c3806a3fba3b5",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-gifts-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-non-investment-income-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-non-investment-income",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 441242,
+      "last_modified": "2026-09-30T20:31:45.000Z",
+      "etag": "006777feca07c988eaa85b1c48929ae6",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-non-investment-income-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-positions-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-positions",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 915384,
+      "last_modified": "2026-09-30T20:31:44.000Z",
+      "etag": "5fe455404a72fe09be319146b25aba8b",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-positions-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-reimbursements-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-reimbursements",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 1138508,
+      "last_modified": "2026-09-30T20:31:47.000Z",
+      "etag": "4bea44b8e1a1c8aee9ec365c4cc9cb53",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-reimbursements-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/financial-disclosures-spousal-income-2026-09-30.csv.bz2",
+      "table": "financial-disclosures-spousal-income",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 515573,
+      "last_modified": "2026-09-30T20:31:46.000Z",
+      "etag": "fffadfc603192ccab2722109dd79e6ce",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/financial-disclosures-spousal-income-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/fjc-integrated-database-2026-09-30.csv.bz2",
+      "table": "fjc-integrated-database",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 279626492,
+      "last_modified": "2026-09-30T09:00:30.000Z",
+      "etag": "3f8e4b1c366d2f3f2d4e1ece34ce5343-34",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/fjc-integrated-database-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/load-bulk-data-2026-09-30.sh",
+      "table": "load-bulk-data",
+      "snapshot_date": "2026-09-30",
+      "extension": "sh",
+      "size_bytes": 18610,
+      "last_modified": "2026-09-30T20:33:19.000Z",
+      "etag": "12ec8449a77db2b26c911c7401426cec",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/load-bulk-data-2026-09-30.sh",
+      "profiles": [
+        "minimal",
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/opinion-clusters-2026-09-30.csv.bz2",
+      "table": "opinion-clusters",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 2467613433,
+      "last_modified": "2026-09-30T09:40:29.000Z",
+      "etag": "f08e77cc3e5aa5cd12ecb7570e0c338f-295",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/opinion-clusters-2026-09-30.csv.bz2",
+      "profiles": [
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/opinions-2026-09-30.csv.bz2",
+      "table": "opinions",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 55252643429,
+      "last_modified": "2026-09-30T09:55:28.000Z",
+      "etag": "7c4caf053f805946e812728f507fd002-6587",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/opinions-2026-09-30.csv.bz2",
+      "profiles": [
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/oral-arguments-2026-09-30.csv.bz2",
+      "table": "oral-arguments",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 691880446,
+      "last_modified": "2026-09-30T20:27:55.000Z",
+      "etag": "6d6eb546178d83ac9e2e902dc9b1a5dd-83",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/oral-arguments-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/originating-court-information-2026-09-30.csv.bz2",
+      "table": "originating-court-information",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 22541446,
+      "last_modified": "2026-09-30T09:03:33.000Z",
+      "etag": "29334f556957e144e62e2b8b8135fb9a-3",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/originating-court-information-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/parentheticals-2026-09-30.csv.bz2",
+      "table": "parentheticals",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 292482829,
+      "last_modified": "2026-09-30T20:26:21.000Z",
+      "etag": "bef1d86e1cbc5eaa6d00a0bd294cbc59-35",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/parentheticals-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-educations-2026-09-30.csv.bz2",
+      "table": "people-db-educations",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 213281,
+      "last_modified": "2026-09-30T20:31:17.000Z",
+      "etag": "3432b5f244b92322c22816f0a78a9db8",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-educations-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-people-2026-09-30.csv.bz2",
+      "table": "people-db-people",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 456021,
+      "last_modified": "2026-09-30T09:00:22.000Z",
+      "etag": "ef9693f7775e16c49eb70b11df84a260",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-people-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-political-affiliations-2026-09-30.csv.bz2",
+      "table": "people-db-political-affiliations",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 130643,
+      "last_modified": "2026-09-30T20:31:17.000Z",
+      "etag": "996fcaf4ab32366ffcbb1ff60183f132",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-political-affiliations-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-positions-2026-09-30.csv.bz2",
+      "table": "people-db-positions",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 1047222,
+      "last_modified": "2026-09-30T09:00:25.000Z",
+      "etag": "027382845576435e1a0488c0bcdc9dea",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-positions-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-races-2026-09-30.csv.bz2",
+      "table": "people-db-races",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 25734,
+      "last_modified": "2026-09-30T20:31:18.000Z",
+      "etag": "ff37d653a1d6ab9f394583e47af5dd2b",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-races-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-retention-events-2026-09-30.csv.bz2",
+      "table": "people-db-retention-events",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 118,
+      "last_modified": "2026-09-30T20:31:16.000Z",
+      "etag": "214b529dc538d2960453ae55cb287aa0",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-retention-events-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people-db-schools-2026-09-30.csv.bz2",
+      "table": "people-db-schools",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 65991,
+      "last_modified": "2026-09-30T09:00:24.000Z",
+      "etag": "7b84eaef72db877caad7e035cf331730",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people-db-schools-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/people_db_race-2026-09-30.csv.bz2",
+      "table": "people_db_race",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 83,
+      "last_modified": "2026-09-30T09:00:23.000Z",
+      "etag": "43d1ef4de96d2f0031c5ddb58282cce9",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/people_db_race-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/schema-2026-09-30.sql",
+      "table": "schema",
+      "snapshot_date": "2026-09-30",
+      "extension": "sql",
+      "size_bytes": 555339,
+      "last_modified": "2026-09-30T20:33:19.000Z",
+      "etag": "2490469f496949d8d3e32e85fefd5408",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/schema-2026-09-30.sql",
+      "profiles": [
+        "minimal",
+        "citation-graph",
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/search_opinion_joined_by-2026-09-30.csv.bz2",
+      "table": "search_opinion_joined_by",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 6184,
+      "last_modified": "2026-09-30T20:20:58.000Z",
+      "etag": "4a4f5ad599131539fdde988be308b97b",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/search_opinion_joined_by-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/search_opinioncluster_non_participating_judges-2026-09-30.csv.bz2",
+      "table": "search_opinioncluster_non_participating_judges",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 65,
+      "last_modified": "2026-09-30T09:55:20.000Z",
+      "etag": "930832b0b12f4cc8280a9d0145c18a35",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/search_opinioncluster_non_participating_judges-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/search_opinioncluster_panel-2026-09-30.csv.bz2",
+      "table": "search_opinioncluster_panel",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 4965939,
+      "last_modified": "2026-09-30T09:55:19.000Z",
+      "etag": "8369acf2ffce4ec2fceacd53d22a9f68",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/search_opinioncluster_panel-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    },
+    {
+      "key": "bulk-data/unmatched-citations-2026-09-30.csv.bz2",
+      "table": "unmatched-citations",
+      "snapshot_date": "2026-09-30",
+      "extension": "csv.bz2",
+      "size_bytes": 222437226,
+      "last_modified": "2026-09-30T20:31:52.000Z",
+      "etag": "a1b183e7062e651da10064c9d0f85a26-27",
+      "url": "https://com-courtlistener-storage.s3.amazonaws.com/bulk-data/unmatched-citations-2026-09-30.csv.bz2",
+      "profiles": [
+        "full"
+      ]
+    }
+  ]
+}

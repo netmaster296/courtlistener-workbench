@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: >-
+  If you use courtlistener-workbench, please cite it as below, and also cite
+  Free Law Project and CourtListener (see CITATIONS.md and NOTICE.md).
+title: courtlistener-workbench
+type: software
+authors:
+  - alias: netmaster296
+    given-names: Jack
+    family-names: Mann
+abstract: >-
+  Self-hosted open-data warehouse, referential-integrity reconciliation pipeline,
+  and citation-graph workbench for Free Law Project's CourtListener bulk data,
+  built with Python 3.13, DuckDB 2.0, and PyArrow 26. Research use only.
+repository-code: "https://github.com/netmaster296/courtlistener-workbench"
+url: "https://github.com/netmaster296/courtlistener-workbench"
+license: GPL-3.0-or-later
+keywords:
+  - courtlistener
+  - free-law-project
+  - open-legal-data
+  - caselaw
+  - citation-network
+  - pagerank
+  - duckdb
+  - parquet
+  - open-data
+references:
+  - type: data
+    title: "CourtListener Bulk Data (snapshot 2026-09-30)"
+    authors:
+      - name: Free Law Project
+    url: "https://www.courtlistener.com/help/api/bulk-data/"
+    year: 2026
+    notes: >-
+      Public AWS S3 bucket s3://com-courtlistener-storage/bulk-data/.
+      Subject to Free Law Project terms and attribution notices in NOTICE.md.
+  - type: article
+    title: >-
+      Network Analysis and the Law: Measuring the Legal Importance of Precedents
+      at the U.S. Supreme Court
+    authors:
+      - family-names: Fowler
+        given-names: James H.
+      - family-names: Johnson
+        given-names: Timothy R.
+      - family-names: Spriggs
+        given-names: James F.
+        name-suffix: II
+      - family-names: Jeon
+        given-names: Sangick
+      - family-names: Wahlbeck
+        given-names: Paul J.
+    journal: Political Analysis
+    year: 2007
+    volume: 15
+    issue: 3
+    start: 324
+    end: 346
+    doi: 10.1093/pan/mpm011
